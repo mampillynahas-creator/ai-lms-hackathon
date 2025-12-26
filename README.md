@@ -12,7 +12,10 @@ instructor@test.com
 admin@test.com
 
 ## Run Locally
+
 pip install -r requirements.txt
+
+
 streamlit run app.py
 
 **Built by: Nahas M N (Linnk Academy AIML Intern)**
